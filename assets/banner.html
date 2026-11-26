@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;background:#0b1424}
+  .b{position:relative;width:1920px;height:600px;overflow:hidden;
+     background:radial-gradient(ellipse 900px 500px at 1480px 330px,#13284a 0%,rgba(11,20,36,0) 70%),
+                linear-gradient(180deg,#0e1a30 0%,#0a1322 100%);font-family:Inter,sans-serif}
+  .grid{position:absolute;inset:0;background-image:
+     linear-gradient(rgba(90,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(90,130,200,.06) 1px,transparent 1px);
+     background-size:48px 48px}
+  .left{position:absolute;left:112px;top:150px}
+  .prompt{font-family:'JetBrains Mono',monospace;font-size:27px;color:#7fa6c9;letter-spacing:.3px}
+  .prompt .g{color:#34c58a}.prompt .u{color:#34c58a;font-weight:700}.prompt .w{color:#d9e2ee}
+  h1{margin:22px 0 0;font-weight:800;font-size:104px;line-height:1;letter-spacing:-2px;color:#f2f4f7}
+  h1 span{background:linear-gradient(90deg,#3b82f6 0%,#6366f1 60%,#7c5cf0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:30px;font-size:31px;line-height:1.45;color:#b7c3d3}
+  .tags{margin-top:30px;display:flex;gap:16px}
+  .tag{font-family:'JetBrains Mono',monospace;font-size:21px;color:#c9d6e6;border:1.5px solid #34507a;
+       background:rgba(30,50,85,.55);border-radius:24px;padding:9px 20px}
+  svg{position:absolute;left:0;top:0}
+  .lbl{font-family:'JetBrains Mono',monospace;fill:#f2f4f7;font-weight:700;text-anchor:middle}
+  .sm{font-family:'JetBrains Mono',monospace;fill:#9fb0c6;font-size:17px;text-anchor:middle}
+</style></head>
+<body><div class="b" id="banner">
+  <div class="grid"></div>
+  <svg width="1920" height="600" viewBox="0 0 1920 600">
+    <defs>
+      <radialGradient id="glow"><stop offset="0" stop-color="#6366f1" stop-opacity=".55"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g transform="translate(-20,-78)">
+    <!-- arestas -->
+    <g stroke="#4b6b9c" stroke-width="2" fill="none" opacity=".85">
+      <line x1="1265" y1="205" x2="1445" y2="380"/>
+      <line x1="1720" y1="200" x2="1550" y2="355"/>
+      <line x1="1535" y1="385" x2="1735" y2="385"/>
+      <line x1="1450" y1="410" x2="1260" y2="510"/>
+      <line x1="1535" y1="425" x2="1650" y2="525"/>
+      <line x1="1740" y1="200" x2="1775" y2="335"/>
+      <line x1="1775" y1="440" x2="1720" y2="510"/>
+    </g>
+    <g stroke="#4b6b9c" stroke-width="2" fill="none" stroke-dasharray="7 9" opacity=".75">
+      <line x1="1320" y1="205" x2="1665" y2="185"/>
+      <line x1="1255" y1="255" x2="1255" y2="480"/>
+      <line x1="1310" y1="545" x2="1645" y2="555"/>
+    </g>
+    <g fill="#7aa2e8">
+      <circle cx="1375" cy="300" r="5"/><circle cx="1610" cy="300" r="5"/><circle cx="1625" cy="385" r="5"/>
+      <circle cx="1360" cy="460" r="5"/><circle cx="1590" cy="475" r="5"/>
+    </g>
+    <!-- nós -->
+    <circle cx="1490" cy="385" r="120" fill="url(#glow)"/>
+    <g stroke-width="3.5" fill="#101c33">
+      <circle cx="1490" cy="385" r="72" stroke="#6366f1"/>
+      <circle cx="1265" cy="205" r="57" stroke="#3b82f6"/>
+      <circle cx="1720" cy="185" r="57" stroke="#22b07d"/>
+      <circle cx="1790" cy="390" r="62" stroke="#f0a500"/>
+      <circle cx="1255" cy="535" r="57" stroke="#f07178"/>
+      <circle cx="1690" cy="565" r="57" stroke="#e86aa6"/>
+    </g>
+    <text class="lbl" x="1490" y="388" font-size="31">LLM</text><text class="sm" x="1490" y="418">raciocínio</text>
+    <text class="lbl" x="1265" y="205" font-size="23">RAG</text><text class="sm" x="1265" y="233">vetores</text>
+    <text class="lbl" x="1720" y="185" font-size="23">MCP</text><text class="sm" x="1720" y="213">APIs</text>
+    <text class="lbl" x="1790" y="390" font-size="23">Dados</text><text class="sm" x="1790" y="418" font-size="15">ETL · SQL</text>
+    <text class="lbl" x="1255" y="535" font-size="23">Agentes</text><text class="sm" x="1255" y="563">juiz</text>
+    <text class="lbl" x="1690" y="565" font-size="23">Visão</text><text class="sm" x="1690" y="593">OCR · CV</text>
+    </g>
+  </svg>
+  <div class="left">
+    <div class="prompt"><span class="g">&gt;</span> <span class="u">srss@cin.ufpe.br</span><span class="w">:~$</span> python -m build_intelligent_systems</div>
+    <h1>Sérgio <span>Santana</span></h1>
+    <div class="sub">Engenheiro de software · IA generativa e RAG<br>Doutorando em Computação no CIn/UFPE · Mestre em Economia (UFS)</div>
+    <div class="tags"><div class="tag">RAG multimodal</div><div class="tag">Agentes</div><div class="tag">MCP</div><div class="tag">Engenharia de dados</div><div class="tag">Segurança de IA</div></div>
+  </div>
+</div></body></html>
